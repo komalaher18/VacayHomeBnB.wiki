@@ -18,7 +18,7 @@ The Key features of the site:
 * Logged-in users can manage their spots like update & delete.
 
 
-3. Reviews:
+[3. Reviews](https://github.com/komalaher18/VacayHomeBnB/wiki/Reviews)
 * Logged-in users can Post a review to the other spots. 
 * Review can be deleted.
 
