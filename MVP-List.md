@@ -13,7 +13,7 @@ The Key features of the site:
 * Logged-in users are directed to the home page to begin exploration.
 * Users who log out are directed to the home page.
 
-[2. Create/Update/Delete a new spot] (https://github.com/komalaher18/VacayHomeBnB/wiki/Create-Update-Delete-a-new-spot%3A/_edit)
+[2. Create/Update/Delete a new spot](https://github.com/komalaher18/VacayHomeBnB/wiki/Create-Update-Delete-a-new-spot%3A/_edit)
 2. Create/Update/Delete a new spot:
 * Logged-in users can create a new Spot.
 * Logged-in users can manage their spots like update & delete.
