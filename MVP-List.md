@@ -6,6 +6,7 @@ The Key features of the site:
 - Spot: Create/Manage/Update/Delete.
 - Review: Create/Update/Delete.
 
+[1. Sign Up, Login, Log out, and Demo-User](https://github.com/komalaher18/VacayHomeBnB/wiki/Sign-Up,-Login,-Log-out,-and-Demo%E2%80%90User:)
 1. Sign Up, Login, Log out, and Demo-User:
 * Users can sign up, log in, and log out.
 * Users can log in as a Demo-User.
