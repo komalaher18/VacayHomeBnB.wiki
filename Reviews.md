@@ -1,0 +1,1 @@
+[Reviews](https://github.com/komalaher18/VacayHomeBnB/wiki/_new)
